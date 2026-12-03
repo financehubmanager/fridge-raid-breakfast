@@ -1,0 +1,278 @@
+{
+ "slug": "u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "ITERASI LAGI",
+ "win_rate": 0.8333333333333334,
+ "n_calls": 6,
+ "total_tokens": 20669,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 1,
+      "deciding_criterion": 4,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both meet the quick high-protein student-fridge breakfast brief."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Flavor and texture are essentially the same; the smoke cue is minor."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both are one-pan, quick, and followable; the smoke cue does not materially change practicality."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A specifies a pinch of chilli flakes, while B leaves the amount unquantified."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "The name is identical and equally catchy."
+       }
+      ],
+      "reason": "The entries are nearly identical, but A is more cookable because it gives a quantity for the chilli flakes. That small precision edge decides the duel.",
+      "tokens": 3353
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "OLD",
+      "margin": 1,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both meet the quick high-protein student-fridge breakfast brief."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Same ingredients and seasoning; the oil cue is a minor technique difference, not a clear taste advantage."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's 'till it shimmers' is simpler and safer for a sleepy student than B's 'just starts to smoke'."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B specifies 'a pinch' of chilli flakes, improving quantity clarity."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Same catchy, accurate title."
+       }
+      ],
+      "reason": "A wins on practicality: the simpler oil cue is easier to follow before class, while B's later chilli-quantity fix is only a minor cookability improvement.",
+      "tokens": 3852
+     }
+    ],
+    "avg_margin": 0.0,
+    "winner": "split",
+    "n_calls": 2,
+    "total_tokens": 7205
+   }
+  ],
+  [
+   "REF-FriedRice-v1",
+   {
+    "x": "NEW",
+    "y": "REF-FriedRice-v1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-FriedRice-v1"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is an 8-minute high-protein breakfast built from eggs, oats, frozen spinach, and yogurt; B is fried rice with prawns and salted egg, not a quick student-fridge breakfast."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B has richer, more layered flavors and textures, though A is still plausible and savory."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses one pan and basic staples with fewer steps; B needs a wok, day-old rice, prawns, and several specialty sauces."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Both are cookable, but A gives a clear per-serving protein estimate while B does not."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both names are catchy and accurately describe the dish."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: A is a quick high-protein breakfast from basic student-fridge ingredients, while B is a more elaborate fried rice that does not meet that brief.",
+      "tokens": 2526
+     },
+     {
+      "order": [
+       "REF-FriedRice-v1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is an 8-minute high-protein breakfast built from oats, eggs, yogurt and frozen spinach; A is a prawn salted-egg fried rice that does not fit the student-fridge breakfast brief."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A reads more immediately delicious with salted egg, prawns, aromatics and lime; B is plausible but less craveable."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B uses one pan and basic staples in 8 minutes; A needs a wok, day-old rice, prawns, salted egg and more prep."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B gives a clear protein estimate and enough quantities; A is precise but omits protein per serving."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's name is catchy and accurately describes the dish; B's 'cake' is memorable but slightly oversells the oat-egg base."
+       }
+      ],
+      "reason": "B wins criterion 1 decisively: it is a 10-minute high-protein breakfast from student staples, while A is a more elaborate fried rice that misses the brief.",
+      "tokens": 3949
+     }
+    ],
+    "avg_margin": 4.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6475
+   }
+  ],
+  [
+   "REF-BananaCake-v3",
+   {
+    "x": "NEW",
+    "y": "REF-BananaCake-v3",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-BananaCake-v3"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is an 8-minute high-protein breakfast from student-fridge staples; B is a long-bake cake."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B reads more immediately delicious, though A's savory flavor combo is plausible."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses one pan and 8 minutes; B needs an oven and 60-70 minutes."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A gives quantities, ordered steps, and a protein estimate; B omits protein per serving."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's name is catchy and accurately describes the oat-egg dish; B's one-pound title is less precise."
+       }
+      ],
+      "reason": "A meets the core 10-minute high-protein student-fridge breakfast brief, while B is a long-bake cake and fails that first criterion.",
+      "tokens": 4076
+     },
+     {
+      "order": [
+       "REF-BananaCake-v3",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is an 8-minute high-protein breakfast from eggs, oats, yogurt, and frozen spinach; A is a long-baked cake."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A sounds richer and more craveable, though B's savory flavor combination is plausible."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B uses one pan and 8 minutes, while A needs an oven, tin, and 60-70 minutes."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B gives clear quantities, ordered steps, and a protein estimate; A is cookable but lacks protein per serving."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's name is catchy and closely matches the crackling oat-egg dish, while A's is clear but less distinctive."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: B directly satisfies the 10-minute, high-protein, student-fridge breakfast brief, while A is a long-baked banana cake. B is therefore overwhelmingly better for this bounty.",
+      "tokens": 2913
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6989
+   }
+  ]
+ ]
+}
